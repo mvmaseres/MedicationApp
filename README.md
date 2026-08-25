@@ -38,8 +38,8 @@ npm --version
 Clona el repositorio y entra en la aplicación móvil:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd <NOMBRE_DEL_REPOSITORIO>/apps/mobile
+git clone https://github.com/mvmaseres/MedicationApp.git
+cd MedicationApp/apps/mobile
 npm ci
 ```
 

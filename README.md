@@ -33,21 +33,6 @@ node --version
 npm --version
 ```
 
-## Crear el proyecto por primera vez
-
-Este apartado solo debe ejecutarlo la persona que inicialice el repositorio.
-
-Desde la raíz del repositorio:
-
-```bash
-mkdir apps
-npx create-expo-app@latest apps/mobile --template default@sdk-57
-```
-
-La plantilla `default` incluye TypeScript y Expo Router. El SDK queda fijado inicialmente a la versión 57 para que todos trabajemos sobre la misma base.
-
-Después de verificar el proyecto, deben subirse al repositorio `package.json` y `package-lock.json`. No debe subirse `node_modules`.
-
 ## Instalar el proyecto existente
 
 Clona el repositorio y entra en la aplicación móvil:

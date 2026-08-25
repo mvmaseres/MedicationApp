@@ -140,8 +140,6 @@ Reinstalar limpiamente las dependencias según `package-lock.json`:
 npm ci
 ```
 
-No compartas datos médicos reales, credenciales ni archivos `.env` mediante el repositorio, incidencias, capturas de pantalla o logs.
-
 ## Flujo de trabajo
 
 1. Crear una rama desde `main`.
